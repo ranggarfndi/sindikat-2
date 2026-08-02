@@ -4,6 +4,8 @@ use Illuminate\Support\Facades\Route;
 use App\Models\Anggota;
 use App\Models\SejarahSindikat;
 use App\Models\BeritaKegiatan;
+use App\Models\Galeri;
+use App\Http\Controllers\GaleriController;
 
 // Halaman Home
 Route::get('/', function () {
@@ -16,7 +18,10 @@ Route::get('/', function () {
                         ->take(3)
                         ->get();
 
-    return view('welcome', compact('anggota', 'sejarah', 'beritaTerbaru'));
+    // Ambil 4 foto galeri terbaru untuk pratinjau di halaman utama
+    $galeriTerbaru = Galeri::latest()->take(4)->get();
+
+    return view('welcome', compact('anggota', 'sejarah', 'beritaTerbaru', 'galeriTerbaru'));
 });
 
 // Halaman Profil & Pejabat
@@ -45,3 +50,5 @@ Route::get('/berita/{slug}', function ($slug) {
     $berita = BeritaKegiatan::where('slug', $slug)->firstOrFail();
     return view('berita-detail', compact('berita'));
 });
+
+Route::get('/galeri', [GaleriController::class, 'index'])->name('galeri.index');

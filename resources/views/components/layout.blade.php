@@ -12,6 +12,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 
+    @stack('styles')
+
     <style>
         :root{ --hud-x: 50%; --hud-y: 50%; }
 
@@ -137,6 +139,7 @@
                         <a href="/profil" class="relative pb-1 hover:text-neon-infohlata hover:drop-shadow-[0_0_8px_#b026ff] transition-all duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[1px] after:w-0 after:bg-neon-infohlata hover:after:w-full after:transition-all">Profil & Pejabat</a>
                         <a href="/sejarah" class="relative pb-1 hover:text-neon-penerangan hover:drop-shadow-[0_0_8px_#39ff14] transition-all duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[1px] after:w-0 after:bg-neon-penerangan hover:after:w-full after:transition-all">Sejarah</a>
                         <a href="/berita" class="relative pb-1 hover:text-neon-siber hover:drop-shadow-[0_0_8px_#00f3ff] transition-all duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[1px] after:w-0 after:bg-neon-siber hover:after:w-full after:transition-all">Berita</a>
+                        <a href="/galeri" class="relative pb-1 hover:text-neon-penerangan hover:drop-shadow-[0_0_8px_#39ff14] transition-all duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[1px] after:w-0 after:bg-neon-penerangan hover:after:w-full after:transition-all">Galeri</a>
                     </div>
                 </div>
 
@@ -155,6 +158,7 @@
                     <a href="/profil" class="py-2 px-2 hover:text-neon-infohlata hover:bg-white/5 transition-colors">> Profil & Pejabat</a>
                     <a href="/sejarah" class="py-2 px-2 hover:text-neon-penerangan hover:bg-white/5 transition-colors">> Sejarah</a>
                     <a href="/berita" class="py-2 px-2 hover:text-neon-siber hover:bg-white/5 transition-colors">> Berita</a>
+                    <a href="/galeri" class="py-2 px-2 hover:text-neon-penerangan hover:bg-white/5 transition-colors">> Galeri</a>
                 </div>
             </div>
         </div>
@@ -234,5 +238,7 @@
             });
         })();
     </script>
+
+    @stack('scripts')
 </body>
 </html>
