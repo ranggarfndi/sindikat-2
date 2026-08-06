@@ -61,3 +61,9 @@ Route::get('/thp1', function () {
 Route::get('/thp2', function () {
     return view('layouts.thp2.thp2');
 })->name('thp2');
+
+Route::get('/7f3b91d2c8e4a6', function () {
+    return response()->json([
+        'flag' => 'yaudaIyaIniFlagSindikat2'
+    ]);
+});
