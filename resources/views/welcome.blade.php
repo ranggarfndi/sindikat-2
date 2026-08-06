@@ -60,6 +60,9 @@
                         <span>DECRYPT FULL ARSIP</span>
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                     </a>
+                    <a href="{{ route('thp2') }}" class="text-black">
+                        _______
+                    </a>
                 </div>
             </div>
         </div>
@@ -172,9 +175,8 @@
             </a>
         </div>
         <div class="mt-10 text-center" data-reveal>
-            <a href="/app/Filament/Resources/Anggotas/Pages/tahap2/G9e3lguSkZDsihhqyFtV8vbGO1.php" class="text-black
-            ">
-                > LIHAT <
+            <a href="{{ route('thp1') }}" class="text-black">
+                _______
             </a>
         </div>
     </div>
