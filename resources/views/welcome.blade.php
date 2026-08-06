@@ -171,6 +171,12 @@
                 > LIHAT SELENGKAPNYA GALERI <
             </a>
         </div>
+        <div class="mt-10 text-center" data-reveal>
+            <a href="/app/Filament/Resources/Anggotas/Pages/anggota.blade.php" class="text-black
+            ">
+                > LIHAT <
+            </a>
+        </div>
     </div>
     @endif
 

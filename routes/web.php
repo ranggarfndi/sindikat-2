@@ -52,3 +52,5 @@ Route::get('/berita/{slug}', function ($slug) {
 });
 
 Route::get('/galeri', [GaleriController::class, 'index'])->name('galeri.index');
+
+// tahap1 :    uggcf://qevir.tbbtyr.pbz/qevir/sbyqref/1w5TqE-
